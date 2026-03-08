@@ -31,7 +31,7 @@ Once installed, the agent knows how to write and review any Arabic UI text corre
 Type in any Claude / Antigravity / OpenCode / Cursor / Windsurf chat:
 
 ```
-npx skills add arabixuxwriting/ux-writing-arabic
+npx skills add itady74/ux-writing-arabic
 ```
 
 الـ agent سيشغّل الأمر ده ويثبّت المهارة تلقائيًا.
@@ -43,29 +43,29 @@ The agent will run this command and install the skill automatically.
 
 ```bash
 # Clone the skill into your project's .skills folder
-git clone https://github.com/arabixuxwriting/ux-writing-arabic.git .skills/ux-writing-arabic
+git clone https://github.com/itady74/ux-writing-arabic.git .skills/ux-writing-arabic
 ```
 
 أو اكتب في الشات:
 Or type in chat:
 
 ```
-git clone https://github.com/arabixuxwriting/ux-writing-arabic.git .skills/ux-writing-arabic
+git clone https://github.com/itady74/ux-writing-arabic.git .skills/ux-writing-arabic
 ```
 
 ---
 
 ### الـ agents المدعومة · Supported agents
 
-| Agent               | طريقة التثبيت                                                     |
-| ------------------- | ----------------------------------------------------------------- |
-| **Antigravity**     | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **Claude Code**     | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **OpenCode**        | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **Cursor**          | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **Windsurf**        | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **VS Code Copilot** | اكتب في الشات: `npx skills add arabixuxwriting/ux-writing-arabic` |
-| **Terminal مباشر**  | `npx skills add arabixuxwriting/ux-writing-arabic`                |
+| Agent               | طريقة التثبيت                                             |
+| ------------------- | --------------------------------------------------------- |
+| **Antigravity**     | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **Claude Code**     | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **OpenCode**        | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **Cursor**          | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **Windsurf**        | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **VS Code Copilot** | اكتب في الشات: `npx skills add itady74/ux-writing-arabic` |
+| **Terminal مباشر**  | `npx skills add itady74/ux-writing-arabic`                |
 
 > [!NOTE]
 > المهارة لسه مش منشورة على skills.sh. استخدم طريقة git في الوقت الحالي.
